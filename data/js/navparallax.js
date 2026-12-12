@@ -28,8 +28,8 @@ var nav_data = `<!-- Nav bar, should persist across pages; add nav_el_sel to cur
                 <button class="nav_el" style="width: 100%;" id="nav_events">Events</button>
                 <div class="nav_dd_menu">
                     <div class="nav_dd_main">
-                        <a href="/events/lectures" id="nav_events_lectures">Lecture Series</a>
                         <a href="/events/openhouse" id="nav_events_openhouse">Open Houses</a>
+                        <a href="/events/lectures" id="nav_events_lectures">Lecture Series</a>
                         <a href="/events/past" id="nav_events_past">Past Events</a>
                     </div>
                 </div>

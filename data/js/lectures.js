@@ -818,7 +818,7 @@ var past_lecs = [
             },
             {
                 type: 'presenter',
-                value: 'Dr. John Church'
+                value: 'Dr. John A. Church'
             },
             {
                 type: 'datetime',
@@ -4446,7 +4446,7 @@ var img_tmp = (m, attr, unbounded) => `<div class="main_group img_contain${unbou
     ${attr ? `<span class="img_credit">${attr}</span>` : ``}
 </div>`;
 
-var vid_tmp = m => `<iframe src="https://www.youtube-nocookie.com/embed/${m}" loading="lazy" class="lecture_media main_group" title="YouTube video player" allowfullscreen></iframe>`;
+var vid_tmp = m => `<iframe src="https://www.youtube-nocookie.com/embed/${m}?controls=0&rel=0" loading="lazy" class="lecture_media main_group" title="YouTube video player" allowfullscreen></iframe>`;
 
 var vid_ph = (m, attr) => `<div data-ytsrc="${m.split(/%%%/g)[1]}">
     <div class="main_group img_contain">
