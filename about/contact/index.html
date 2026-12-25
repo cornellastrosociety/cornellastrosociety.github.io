@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="How to get in touch with the Cornell Astronomical Society.">
+    <meta name="og:description" content="How to get in touch with the Cornell Astronomical Society.">
+    <meta name="og:title" content="Contact Us | The Cornell Astronomical Society">
+    <meta name="og:type" content="website">
+    <meta property="og:image" content="https://www.cornellastrosociety.org/data/img/epic.jpg">
+    <meta name="twitter:image:src" content="https://www.cornellastrosociety.org/data/img/epic.jpg">
+    <title>Contact Us | The Cornell Astronomical Society</title>
+    <link rel="stylesheet" href="/data/css/index.css">
+    <style>
+        body:before {
+            content: "";
+            display: block;
+            position: fixed;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -10;
+            background: url(/data/img/aurora.jpg) no-repeat top center;
+            background-size: cover;
+        }
+
+        th,
+        td {
+            text-align: left;
+            padding: 6px;
+            font-size: 0.75em;
+        }
+
+        td {
+            font-family: Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        tr:nth-child(odd) {
+            background-color: rgb(100, 100, 100);
+        }
+
+        tr:nth-child(even) {
+            background-color: rgb(75, 75, 75)
+        }
+
+        #main_box a:link,
+        #main_box a:visited,
+        #main_box a:hover,
+        #main_box a:active {
+            color: rgb(255, 112, 112);
+        }
+    </style>
+</head>
+
+<body style="background-color: black; color: rgb(234, 234, 234); overflow-x: hidden;">
+
+    <script src="/data/js/nav.js"></script>
+    <script>
+        document.getElementById('nav_about').classList.add('nav_el_sel');
+        document.getElementById('nav_about_contact').classList.add('nav_el_sel');
+        showhide("about");
+    </script>
+
+    <div id="main" style="margin: auto; max-width: 67vw; animation: fadein ease-in-out 1.5s none;">
+
+        <!-- Title text -->
+        <div style="width: 100%; background-color: rgba(0, 0, 0, 0.65); text-align: center; margin: auto; max-width: 100%; box-sizing: border-box; font-family: Georgia, 'Times New Roman', Times, serif; text-shadow: rgba(0, 0, 0, 0.3) 0px 6px 0px; padding: 5vh 1vw; font-size: 41px; font-weight: bold;">Contact Us</div>
+
+        <div style="padding: 2vh;"></div>
+
+        <!-- Main content -->
+        <div id="main_box" style="width: 100%; background-color: rgba(0, 0, 0, 0.65); text-align: left; margin: auto; padding: 6vh 2vw; max-width: 100%; box-sizing: border-box; text-shadow: rgba(0, 0, 0, 0.5) -1px -1px 0px, rgba(0, 0, 0, 0.5) 1px 1px 0px; line-height: 1.375em;">
+            <div class="main_content" style="display: grid; grid-template-columns: 49% 2% 49%;">
+                <div style="font-size: 1.375em; line-height: normal; text-align: center;">
+                    <p>
+                        Have a question about the Fuertes Observatory, the Cornell Astronomical Society, or astronomy in general? Contact the Cornell Astronomical Society by:
+                    </p>
+                    
+                    <p>
+                        <b>Email:</b> <a href="mailto:astrosociety@cornell.edu">astrosociety@cornell.edu</a>
+                    </p>
+                    
+                    <p>
+                        <b>Phone:</b> <a href="tel:6072553557">(607) 255-3557</a>
+                    </p>
+
+                    <p>
+                        <b>Mail:</b>
+                        122 Sciences Drive<br>
+                        Space Sciences Building<br>
+                        Ithaca, New York 14853
+                    </p>
+
+                    <p style="padding-top: 2vh;">We'll get back to you as soon as we can!</p>
+                </div>
+                <div></div>
+                <div style="padding: 1vw; text-align: center;">
+                    <img src="/data/img/ib.jpeg" style="width: 100%; border: 1px solid white; max-width: 50vw;" alt="Prof. Boothroyd observing with the Irving Porter Church Memorial Refractor Telescope">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/data/js/footer.js"></script>
+</body>
+
+</html>

@@ -15,6 +15,7 @@ var nav_data = `<!-- Nav bar, should persist across pages; add nav_el_sel to cur
                         <a href="/about/fuertes" id="nav_about_fuertes" class = "nav_dd_sub">Fuertes History <br> <br style = "font-size: 1vh"></a>
                         <a href="/about/irvhistory" id="nav_about_irvhistory" class = "nav_dd_sub">Telescope History <br> <br style = "font-size: 1vh"></a>
                         <a href="/about/slides" id="nav_about_slides" class = "nav_dd_sub">Lantern Slides <br> <br style = "font-size: 1vh"></a>
+                        <a href="/about/contact" id="nav_about_contact" class = "nav_dd_sub">Contact Us <br> <br style = "font-size: 1vh"></a>
                     </div>
                 </div>
           
@@ -70,6 +71,7 @@ var nav_data = `<!-- Nav bar, should persist across pages; add nav_el_sel to cur
                         <a href="/about/fuertes" id="nav_about_fuertes">Fuertes History</a>
                         <a href="/about/irvhistory" id="nav_about_irvhistory">Telescope History</a>
                         <a href="/about/slides" id="nav_about_slides">Lantern Slides</a>
+                         <a href="/about/contact" id="nav_about_contact">Contact Us</a>
                     </div>
                 </div>
             </div>

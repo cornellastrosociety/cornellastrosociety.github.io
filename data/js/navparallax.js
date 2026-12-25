@@ -11,6 +11,7 @@ var nav_data = `<!-- Nav bar, should persist across pages; add nav_el_sel to cur
                         <a href="/about/fuertes" id="nav_about_fuertes">Fuertes History</a>
                         <a href="/about/irvhistory" id="nav_about_irvhistory">Telescope History</a>
                         <a href="/about/slides" id="nav_about_slides">Lantern Slides</a>
+                        <a href="/about/contact" id="nav_about_contact">Contact Us</a>
                     </div>
                 </div>
             </div>
